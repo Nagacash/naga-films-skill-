@@ -20,6 +20,7 @@ ln -s "/Volumes/PortableSSD/CODING/Skills/naga-films" ~/.claude/skills/naga-film
 
 Used by the pipeline when present; the skill says so and falls back when missing.
 
+- Three.js skill (3D scenes, cameras, lighting) for the three.js route
 - `watch` skill (bradautomates/claude-video): frames and transcripts from reference videos
 - `rea-video` (JuneYaooo/rea-video): shot-by-shot reverse engineering
 - still-to-film / shot-director (AustinZ21/cinematic-skills): depth shots, flash check, finishing scripts

@@ -30,9 +30,10 @@ Each entry: the look to aim for, the usual route, and what to ask the user for. 
 ## Fern style (long-form 3D documentary)
 - Look: long-form 3D explainer documentary, realistic scenes, critique-checked.
 - Route: three.js or AI video per shot; run a critique pass on every scene.
-- Ask for: 2–3 references, topic, target length.
+- Source: the most popular video from the channel as the main reference, plus 1–2 others.
+- Ask for: 2–3 references, topic, target length. Use a 20 s demo before any long film.
 
 ## Zelva style (cinematic 2D story shorts)
 - Look: cinematic 2D with professional-grade composition.
-- Route: AI video model with a reference-matching prompt, then targeted corrections on background consistency.
+- Route: AI video model (Seedance 2.5 via an API key from an aggregator such as k-e.ai, or the user's own provider) with a reference-matching prompt, then targeted corrections on background consistency. Background characters often drift out of style; fix them with a specific prompt, not a full re-render.
 - Ask for: the top 5 reference videos, story idea, budget for generations.

@@ -15,7 +15,7 @@ One skill for the whole job: brief → reference analysis → style guide → sh
 4. **Route.** Pick the render route per brief (`references/render-routes.md`):
    - Stylized, 2D, 3D-explainer, documentary-with-motion-graphics → free local route (HyperFrames depth-shot or three.js).
    - Photoreal or complex multi-angle motion → AI video model route (Seedance, Kling, Higgsfield) when the user has a key set up. Say which route you chose and why before rendering.
-5. **Demo first.** Always render a 10–15 s demo before any full film. Run a critique pass: objects passing through each other, scenes that don't make sense, style drift from the references, dead characters or frozen hands. Show the user the demo and the critique list, then wait for corrections.
+5. **Demo first and correction loop.** Always render a 10–15 s demo before any full film. Run a critique pass: objects passing through each other, scenes that don't make sense, style drift from the references, dead characters or frozen hands. Show the user the demo and the critique list, then wait for corrections. Corrections are short and specific ("make the characters move more", "fix the hands"). Re-render the demo after each round until it passes, then go to full render.
 6. **Render and verify.** Render shots in order. Verify with contact sheets and frame snapshots (`webapp-testing` Playwright pattern for HTML compositions). State plainly that the agent cannot watch the video live; verification is by frames and audio metrics.
 7. **Finish and deliver.** Load `references/finishing.md`: encode, flash check, audio check, export to the output folder, and send the file to the user.
 

@@ -15,6 +15,8 @@ Goal: turn 2–3 reference videos into a shot list and style facts the agent can
 6. **Per-shot prompt.** One reproducible prompt per shot (what rea-video calls the reverse-engineered prompt). Keep it concrete: subject, action, camera, lighting, style tokens.
 7. **Route call.** Mark each shot: free local / AI video / needs footage. Hand to `render-routes.md`.
 
+8. **Contact sheet.** Build one grid of evenly spaced reference frames (one image, labelled by timestamp). Put it in the prompt and the style guide. Each render is checked against it, frame by frame.
+
 ## Output
 - `analysis/shot-list.md` (table) and `analysis/style-facts.md` (look, pacing, sound).
 - Feed both into `style-guide.md`.
