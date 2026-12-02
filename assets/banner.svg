@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <radialGradient id="glow" cx="30%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#1a1608"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="640" fill="none" stroke="#CDBE78" stroke-opacity="0.15" stroke-width="2"/>
+  <image xlink:href="logo.png" x="60" y="60" width="500" height="595" preserveAspectRatio="xMidYMid meet"/>
+  <text x="640" y="250" font-family="Helvetica Neue, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="4" fill="#CDBE78">NAGA FILMS</text>
+  <text x="644" y="318" font-family="Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="400" letter-spacing="1" fill="#f2efe4">Brief in. Finished film out.</text>
+  <line x1="644" y1="360" x2="1200" y2="360" stroke="#CDBE78" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="644" y="415" font-family="Menlo, Courier New, monospace" font-size="21" fill="#CDBE78" fill-opacity="0.85">brief → analysis → direction → demo → film</text>
+  <text x="644" y="480" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" fill="#8a8470">A Claude skill for stylized films, from reference videos.</text>
+</svg>
